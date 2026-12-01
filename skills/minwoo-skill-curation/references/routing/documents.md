@@ -27,7 +27,7 @@
 | Google Docs·Sheets·Slides 원본 | google-drive:google-drive와 해당 google-docs·google-sheets·google-slides 스킬. 발표는 presentations:Presentations의 Google 경로도 적용 | 지정한 원본에서 다시 열어 수정 위치 확인 |
 | 재사용할 개인 산출물 템플릿 | template-creator:template-creator와 대상 형식 스킬 | 예시 입력을 바꿔 새 문서에도 적용되는지 확인 |
 
-보고서·안내문·강의 자료를 새로 편집할 때는 [공통 편집·디자인 검수](document-quality.md)를 적용한다. 원문과 최종 화면을 각각 대조하고 발견한 문제를 고쳐 해당 쪽을 다시 본다. 답변에는 완성 파일 또는 지정한 원본 링크를 전달하고 직접 확인하지 못한 부분을 밝힌다.
+새 문서나 큰 디자인 개편은 초안을 만든 다음 [공개 사례 비교와 수정본 검수](document-quality.md#초안과-공개-사례-비교)를 적용한다. 지정 양식에서는 바꿀 수 있는 부분만 다듬는다. 답변에는 완성 파일 또는 지정한 원본 링크를 전달하고 직접 확인하지 못한 부분을 밝힌다.
 
 입력 파일의 확장자와 사용자가 요청한 출력 위치를 구별한다. Google 원본, 열린 편집 세션, Pages·Notion 요청은 [연결 서비스](services.md)의 해당 경로를 따른다. 저장소의 README·AGENTS.md는 해당 저장소에서 편집한다.
 

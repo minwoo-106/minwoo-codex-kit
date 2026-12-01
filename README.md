@@ -19,7 +19,7 @@
 
 [자연스러운 글과 말투](docs/NATURAL-WRITING.md): 내 말투·격식·공손함을 상황에 맞게 조절하는 일반 문체 편집 스킬.
 
-[업무 문서 편집·디자인 검수](skills/minwoo-skill-curation/references/routing/document-quality.md): 지정 양식·사실·필수 고지를 보존하고 불필요한 장식·작은 부가 문구·페이지 낭비를 점검한다. 기존 제작 도구에 조건부로 연결하며 새 스킬이나 승인 단계는 추가하지 않는다. [공개 후보 검토](skills/minwoo-skill-curation/references/routing/document-candidates.md), [합성 문서 전후 비교](evals/DOCUMENT-QUALITY.md).
+[업무 문서 편집·디자인 검수](skills/minwoo-skill-curation/references/routing/document-quality.md): 새 문서·큰 디자인 개편은 초안을 유사한 공개 문서 2건 이상과 비교한 뒤 가독성과 디자인을 다듬고 수정본을 직접 확인한다. 지정 양식을 우선하며 간단한 수정은 이 비교에서 제외한다. [공개 후보 검토](skills/minwoo-skill-curation/references/routing/document-candidates.md), [합성 문서 전후 비교](evals/DOCUMENT-QUALITY.md).
 
 [코딩 구현·검증 강화](docs/ENGINEERING-CRAFT.md): 새 역할 7개, 기존 확장 2개와 안전한 리팩터링 선택 안내.
 
