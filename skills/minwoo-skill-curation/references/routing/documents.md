@@ -1,41 +1,38 @@
-# 문서와 데이터 선택
+# 문서 종류별 제작과 검수
 
-초안을 쓰기 전에 문서의 목적과 출력 형식을 각각 확인한다. 양식 없는 업무 보고서의 구성을 맡았거나 기존 보고서를 사례와 비교해 개편한다면 [reference-led-report](../../../reference-led-report/SKILL.md)를 먼저 읽고 아래 형식별 제작 스킬과 함께 사용한다. 사용자가 양식을 지정했다면 그 양식과 형식별 스킬을 따른다. PDF·Word 같은 확장자만으로 스킬 선택을 끝내지 않는다.
+문서 파일을 새로 만들거나 크게 고칠 때는 **무슨 문서인지**와 **어떤 파일을 받을지** 두 가지를 고른다. 아래에서 해당하는 행만 읽는다. 목적에 맞게 내용을 구성하고, 초안 작성 전에 현재 환경에서 출력 형식의 제작 스킬 본문을 연다. 이미 읽은 지침은 다시 열지 않는다.
 
-보고서·일지·안내문 등 문서 파일의 신규 작성·서식 개편에는 [문서 편집·디자인 검수](document-quality.md)를 함께 읽는다. 형식별 제작 스킬이 작업을 주도하고 이 기준은 내용·양식 검수를 보완한다. 단순 읽기·텍스트 추출·원형 보존 변환에는 새 편집 절차를 적용하지 않는다.
+## 문서 종류별 작업 순서
 
-교육 자료·여러 편의 발표·시연 파일의 최종 검수에는 [발표와 시연 검수](document-quality.md#발표와-시연-검수)를 참고한다. 단일 수치나 오탈자 수정에는 해당 부분만 확인한다.
+| 만들 문서 | 작성할 때 | 완성본에서 확인할 것 |
+| --- | --- | --- |
+| 양식 없는 업무 보고서·비교 보고서 | [공개 사례로 보고서 구성](../../../reference-led-report/SKILL.md)으로 독자의 결정과 비교 기준을 정한다. 확인한 사실·미정 사항을 형식 제작에 넘긴다. | 독자가 본문이나 표에서 결론의 근거와 남은 결정을 찾을 수 있는가 |
+| 지정 양식 보고서·주간 일지 | 제공된 양식의 필드에 기간·실적·다음 조치를 대응시킨다. 원문에 없는 담당자나 기한을 채우지 않는다. | 원본 양식과 완성본을 나란히 보고 필수 칸·단위·결재란·인쇄 영역을 대조한다. |
+| 안내문·매뉴얼·레시피 | 대상과 준비물, 실제 행동 순서, 끝났는지 판단할 방법을 배치한다. 표에는 찾아볼 값과 단위를 함께 둔다. | 처음 보는 사람이 첫 행동과 중요한 조건을 찾는가. 수량은 독자에게 익숙하게 표기한다. 예를 들어 ‘1.5큰술’. |
+| 발표·강의·시연 | 청중이 끝에 설명하거나 해볼 일을 정한다. 개념을 보여준 뒤 예시와 실습을 잇는다. 대본을 요청하면 실제 발화는 발표자 노트에 둔다. | 발표 크기에서 핵심이 읽히는지, 노트와 시연 링크가 최종 파일에도 남았는지 본다. [발표와 시연 검수](document-quality.md#발표와-시연-검수) |
+| 계산표·비교표·집계 파일 | 원자료·단위·집계 기준을 정하고 계산이 필요한 셀은 수식으로 연결한다. | 대표 행과 합계를 원자료로 대조하고 값 변경 시 관련 결과가 따라오는지 본다. |
+| 공지·메일·대본의 문안 | 문체 조정이 필요하면 minwoo-natural-writing, 네이버 카페 공지 작성부터 승인 후 게시까지 맡으면 [카페 공지](../../../naver-cafe-post/SKILL.md)를 사용한다. | 독자·원래 뜻·다음 행동을 대조한다. 문안만 요청한 경우 채팅에서 마친다. |
 
-다른 문서 스킬이 실제로 필요할 때만 [공개 후보 검토](document-candidates.md)를 참고한다. 후보를 읽는 것과 설치·실행은 다르며 기존 도구와 같은 역할을 중복 설치하지 않는다.
+여러 결과물을 요청하면 각각 검수한다. 예를 들어 강의 PPT와 참가자 안내 PDF는 같은 실습 순서를 공유하되, 발표자 노트와 참가자가 따라 할 지시는 각 독자에게 맞춰 나눈다. 기존 파일의 오탈자·날짜 한 곳만 바꿀 때는 원형을 유지하고 바꾼 곳과 주변만 확인한다. 읽기·추출·그대로 변환에는 위 작성 단계를 붙이지 않는다.
 
-기존 문서의 숫자·날짜 한 곳을 고치는 요청이면 원래 셀·문단의 서식을 유지한다. 바뀐 값과 그 주변의 줄바꿈만 대조하고 문서 전체를 재설계하지 않는다.
+## 출력 형식과 납품 검수
 
-금융 멀티에이전트 연구를 명시적으로 할 때만 [TradingAgents 후보](ai-workflow-candidates.md#tradingagents)를 검토한다. 일반 표 분석이나 투자 판단에 자동으로 호출·설치하지 않는다.
+| 요청한 출력·작업 위치 | 열어볼 제작 스킬 | 마지막 확인 |
+| --- | --- | --- |
+| Word·DOCX | documents:documents | 최종본을 렌더해 문단·표·쪽 나눔 확인 |
+| PDF | pdf:pdf | 최종 PDF의 모든 쪽을 실제 읽기 크기로 확인 |
+| 발표 자료·PPTX·Spaces 발표 | presentations:Presentations | 요청한 형식으로 열어 슬라이드·노트·링크 확인 |
+| XLSX·CSV·표 분석 | spreadsheets:Spreadsheets | 수식이 있는 파일은 재계산 결과, CSV는 헤더·인코딩·행 수 확인 |
+| 지정된 열린 Excel | spreadsheets:excel-live-control | 지정 세션에서 변경 범위와 결과 재조회 |
+| Google Docs·Sheets·Slides 원본 | google-drive:google-drive와 해당 google-docs·google-sheets·google-slides 스킬. 발표는 presentations:Presentations의 Google 경로도 적용 | 지정한 원본에서 다시 열어 수정 위치 확인 |
+| 재사용할 개인 산출물 템플릿 | template-creator:template-creator와 대상 형식 스킬 | 예시 입력을 바꿔 새 문서에도 적용되는지 확인 |
 
-SQLite 데이터를 반복 탐색할 별도 자료실이 필요할 때만 [개발·데이터 참고 후보](development-tool-candidates.md#datasette)의 Datasette 절을 확인한다. 일반 표·CSV 분석이나 스프레드시트 산출물은 아래 기존 형식 도구로 처리하며 새 서버 설치·게시를 자동 진행하지 않는다.
+보고서·안내문·강의 자료를 새로 편집할 때는 [공통 편집·디자인 검수](document-quality.md)를 적용한다. 원문과 최종 화면을 각각 대조하고 발견한 문제를 고쳐 해당 쪽을 다시 본다. 답변에는 완성 파일 또는 지정한 원본 링크를 전달하고 직접 확인하지 못한 부분을 밝힌다.
 
-일반 글·메일·공지·대본의 번역투·반복·내 말투·격식·공손함 편집은 minwoo-natural-writing이 맡는다. 단순 맞춤법은 바로 처리한다. 브랜드 전체 말투 체계는 minwoo-brand-voice, 홈페이지 문구 기획은 minwoo-web-copy가 주도하며 같은 문구에 편집 절차를 중복 적용하지 않는다.
+입력 파일의 확장자와 사용자가 요청한 출력 위치를 구별한다. Google 원본, 열린 편집 세션, Pages·Notion 요청은 [연결 서비스](services.md)의 해당 경로를 따른다. 저장소의 README·AGENTS.md는 해당 저장소에서 편집한다.
 
-문서 파일이나 연결 서비스에서 편집한다면 문체는 보조 역할이다. 필수 형식 스킬과 사용자가 지정한 저장·발송 범위를 유지한다. 글을 다듬는 요청만으로 메일을 보내거나 게시하지 않는다.
+## 필요한 경우에만 더 보기
 
-먼저 입력이 아니라 **요청한 출력 형식·저장 위치·현재 편집 대상**으로 경로를 고른다. 이어서 선택한 스킬의 최신 형식 라우팅과 렌더 검증 절차를 따른다.
-
-| 대상 | 필요한 스킬 |
-| --- | --- |
-| Word·DOCX 파일 제작·편집·서식·변경 추적 | documents:documents |
-| PDF 읽기·제작·레이아웃·페이지 검사 | pdf:pdf |
-| XLSX·CSV·표 분석·스프레드시트 산출물 | spreadsheets:Spreadsheets |
-| 사용자가 지정한 열린 Excel 세션 | spreadsheets:excel-live-control |
-| 일반 발표 자료·PPTX·Spaces 발표 자료 | presentations:Presentations |
-| Google Docs 원본 | google-drive:google-drive → google-drive:google-docs |
-| Google Sheets 원본 | google-drive:google-drive → google-drive:google-sheets |
-| Google Slides 원본·템플릿 | presentations:Presentations의 Google 경로 + google-drive:google-slides |
-| 원본을 바탕으로 재사용할 개인 산출물 템플릿 | template-creator:template-creator |
-
-화살표는 서비스 진입 후 필요한 형식 안내를 선택한다는 뜻이다. Google 파일을 다룰 때 Google Drive가 공통 진입점이며 구체적인 도구 사용은 해당 스킬을 따른다.
-Google Slides는 presentations의 경로 안내가 요구하는 Drive 흐름을 보존한다. Google 문서를 임의로 로컬 파일이나 Spaces 사본으로 대체하지 않는다.
-발표 자료의 일반 요청·명시적 파일 요청·기존 문서 수정은 presentations의 우선순위대로 결정한다. 입력이 PPTX라는 이유만으로 출력도 PPTX라고 단정하지 않는다.
-열린 문서 편집은 연결 세션·지원 기능을 먼저 조회한다. 문서 제어 도구가 노출됐다는 이유로 열린 파일이나 편집 권한이 있다고 추정하지 않는다.
-일반 채팅 답변은 문서로 저장하지 않는다. 저장소 README·AGENTS.md 작업은 저장소 파일에 작성하고 Pages로 옮기지 않는다. Pages·Notion 저장이 목적이면 [연결 서비스](services.md)를 사용한다.
-
-네이버 카페 회원용 공지의 작성·수정·승인 후 게시는 [naver-cafe-post](../../../naver-cafe-post/SKILL.md)를 사용한다. 일반 공지의 문체 교정만 필요하면 minwoo-natural-writing을 선택한다.
+- 브랜드 전체의 표현 원칙은 minwoo-brand-voice, 홈페이지 문구 기획은 minwoo-web-copy가 맡는다.
+- 기존 제작기로 충족하기 어려운 기능은 [공개 문서 도구 후보](document-candidates.md)에서 확인한다.
+- 별도 SQLite 탐색 자료실은 [Datasette](development-tool-candidates.md#datasette), 명시적인 금융 멀티에이전트 연구는 [TradingAgents](ai-workflow-candidates.md#tradingagents)를 참고한다.

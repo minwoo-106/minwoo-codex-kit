@@ -3,7 +3,7 @@
 내 Codex 공통 규칙과 자주 쓰는 작업 절차를 관리하는 개인용 저장소.
 새 PC에는 공통 규칙과 필요한 스킬만 설치하고, 프로젝트에는 그 프로젝트의 사실만 추가한다.
 
-- [공개 사례를 참고하는 보고서](skills/reference-led-report/SKILL.md)
+- [문서 종류별 제작과 검수](skills/minwoo-skill-curation/references/routing/documents.md)에서 보고서·일지·안내문·발표·계산표의 작업 순서와 출력 도구를 고른다.
 
 - [네이버 카페 공지 작성과 게시](skills/naver-cafe-post/SKILL.md)
 
