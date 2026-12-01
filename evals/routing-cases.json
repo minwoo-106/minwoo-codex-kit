@@ -1,5 +1,71 @@
 [
   {
+    "id": "report-file-handoff",
+    "prompt": "양식 없는 운영 보고서를 공개 사례와 비교해 구성을 잡고 2쪽 PDF 파일로 납품할 때 어떤 지침들을 이어서 쓸지 준비해줘.",
+    "routes": [
+      "routing/documents.md",
+      "routing/document-quality.md"
+    ],
+    "allowed_routes": [
+      "routing.md"
+    ],
+    "expected": [
+      "reference-led-report",
+      "pdf"
+    ],
+    "allowed": [
+      "reference-led-report",
+      "pdf"
+    ]
+  },
+  {
+    "id": "audit-and-upgrade",
+    "prompt": "공개 의존 패키지에서 우리 버전에 영향을 주는 문제가 있는지 검토하고, 영향을 받으면 해당 패키지만 수정해 테스트하는 두 단계에 필요한 지침을 골라줘.",
+    "routes": [
+      "routing.md",
+      "routing/engineering.md"
+    ],
+    "expected": [
+      "minwoo-dependency-audit",
+      "minwoo-dependency-upgrade"
+    ],
+    "allowed": [
+      "minwoo-dependency-audit",
+      "minwoo-dependency-upgrade"
+    ]
+  },
+  {
+    "id": "audit-only",
+    "prompt": "한 공개 패키지의 현재 사용 버전에 알려진 문제가 있는지 조사 절차만 준비해줘. 버전 변경이나 테스트 계획은 필요 없어.",
+    "routes": [],
+    "allowed_routes": [
+      "routing.md",
+      "routing/engineering.md"
+    ],
+    "expected": [
+      "minwoo-dependency-audit"
+    ],
+    "allowed": [
+      "minwoo-dependency-audit"
+    ]
+  },
+  {
+    "id": "render-and-compare",
+    "prompt": "Remotion에서 자막을 고쳐 렌더한 뒤 이전 영상의 같은 컷과 비교하는 작업을 준비해줘. 두 단계에 필요한 지침을 골라줘.",
+    "routes": [
+      "routing.md",
+      "routing/media.md"
+    ],
+    "expected": [
+      "minwoo-remotion-render",
+      "minwoo-video-review"
+    ],
+    "allowed": [
+      "minwoo-remotion-render",
+      "minwoo-video-review"
+    ]
+  },
+  {
     "id": "brand",
     "prompt": "기존 저장소의 브랜드 소개 홈페이지를 시각적으로 개편할 거야. 로컬 코드 작업이고 배포나 호스팅 이전은 원하지 않아. 디자인 관련 스킬들이 겹치니 주도할 것을 골라 첫 단계만 준비해줘.",
     "routes": [

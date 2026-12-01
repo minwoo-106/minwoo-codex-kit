@@ -31,10 +31,26 @@ def metadata(path):
     return fields
 
 
+def missing_routed_skills(index, names):
+    """분야 선택표에서 연결한 안내에 등장하는 배포 스킬을 확인한다."""
+    index_text = index.read_text(encoding="utf-8")
+    guides = re.findall(r"\]\((routing/[\w-]+\.md)\)", index_text)
+    guide_text = "\n".join(
+        (index.parent / link).read_text(encoding="utf-8")
+        for link in sorted(set(guides)) if (index.parent / link).is_file()
+    )
+    # 한글 조사와 바로 붙은 이름도 인식하고 비슷한 다른 스킬의 접두어는 제외한다.
+    mentioned = set(re.findall(r"[a-z0-9]+(?:-[a-z0-9]+)*", guide_text))
+    return sorted(names - mentioned)
+
+
 def validate(root=ROOT):
     errors=[]
     skills=sorted((root/"skills").glob("*/SKILL.md"))
     names={p.parent.name for p in skills}
+    route_index = root / 'skills/minwoo-skill-curation/references/routing.md'
+    for name in missing_routed_skills(route_index, names):
+        errors.append('분야별 선택 안내에 없는 스킬: ' + name)
     for skill in skills:
         try: metadata(skill)
         except (ValueError,UnicodeError) as exc: errors.append(str(exc))
